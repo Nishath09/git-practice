@@ -1,0 +1,3 @@
+Application name: Employee Management System
+Application version: 1.0
+Status: Active
